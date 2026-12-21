@@ -1,0 +1,452 @@
+{
+ "batch": 1,
+ "date": "2026-12-22",
+ "tiers": {
+  "<=15000": 117,
+  "15001-20000": 127,
+  "20001-25000": 167,
+  ">25000": 177
+ },
+ "allocations": {
+  "Calgary": [
+   {
+    "title": "2027 Arctic Cat M 858 Sno Pro ALPHA ONE 154\"/3.00\" Manual - G8 Gauge White",
+    "stock": "AS27-006",
+    "id": "18815083",
+    "condition": "NEW",
+    "odometer": null,
+    "price_cad": 23699,
+    "biweekly": 167,
+    "type": "Snowmobile",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/4E/48/4E48368F-1BBF-4B7D-A2FE-D2A38F3DA416.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/42/D1/42D14F02-B842-49CA-B483-12034FAB6F24.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/CA/FE/CAFEF4B8-A5DF-447B-A0C4-AE654A5C49D7.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/DA/CF/DACF46F3-2AFE-4BE3-BFE3-E84884CAA854.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/12/C4/12C43FBB-5607-47CA-8FC2-9318CE41178F.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/CF/0A/CF0AFA8D-DF21-4619-BCC1-A835D947397C.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/NEW-Inventory-2027-Arctic-Cat-Snowmobile-M-858-Sno-Pro-ALPHA-ONE-154-3-00-Manual-G8-Gauge-White-Northside-Motorsports-18815083?ref=list"
+   },
+   {
+    "title": "2026 Honda Rancher 420",
+    "stock": "HQ26-075",
+    "id": "18564535",
+    "condition": "USED",
+    "odometer": "10 km",
+    "price_cad": 11663,
+    "biweekly": 117,
+    "type": "ATV",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/BC/77/BC7799B5-BD44-4D9B-B2EA-E10CF025E948.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/70/5E/705E9184-8039-481F-907D-E6DB07EE9DA7.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/B2/94/B294297F-37ED-4215-9B7D-D6E1BF615B71.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/CD/9F/CD9FEF07-C5D8-471F-94C2-F52AC6BC8C0F.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/E9/B1/E9B15198-845F-4C0E-B637-D0EEC1936378.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/AC/FE/ACFE374B-C963-44DF-899A-70EDEDA4176A.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/USED-Inventory-2026-Honda-ATV-Rancher-420-Northside-Motorsports-18564535?ref=list"
+   }
+  ],
+  "Sammy Kollins Edmonton": [
+   {
+    "title": "2026 Ski-Doo Expedition\u00ae Sport 900 ACE",
+    "stock": "Consign Skidoo",
+    "id": "19452875",
+    "condition": "USED",
+    "odometer": "82 km",
+    "price_cad": 15820,
+    "biweekly": 127,
+    "type": "Snowmobile",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/86/D2/86D200EA-C1AB-4746-9496-2E1359B9D3DF.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/06/E0/06E06126-E4D2-40D2-A88D-F6DABACAA107.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/0D/0C/0D0CD13A-D50B-49C4-9389-04DE3D183326.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/3B/10/3B10216B-999C-4299-BA3E-C1C5D418319E.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/B7/A6/B7A6E9D6-863B-4656-862C-7FB415DACDB2.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/CD/AC/CDAC0E41-57A4-49D9-8478-E1C34DBD0FA7.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/USED-Inventory-2026-Ski-Doo-Snowmobile-Expedition-Sport-900-ACE-Northside-Motorsports-19452875?ref=list"
+   },
+   {
+    "title": "2021 Yamaha Wolverine\u00ae RMAX\u21224 1000 EPS",
+    "stock": "YU21-029",
+    "id": "11172286",
+    "condition": "USED",
+    "odometer": "54 km",
+    "price_cad": 39500,
+    "biweekly": 177,
+    "type": "Side-by-side",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/05/9A/059A6BED-0236-4001-9B43-8B6B8DE89E8B.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/7A/C9/7AC9519D-A8BC-4402-BB1D-95A5F429CC4F.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/99/C1/99C12704-1140-4D28-A257-38691946B158.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/35/C4/35C4CA11-A086-4C40-87C7-D7AF1C68D5BB.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/AA/9C/AA9C9430-75F3-44BC-ACF9-EB21A3DF89BF.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/D1/29/D129C01B-1B7D-4BAE-B67D-AF4C35A25960.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/USED-Inventory-2021-Yamaha-Utility-Vehicle-Wolverine-RMAX-4-1000-EPS-Northside-Motorsports-11172286?ref=list"
+   }
+  ],
+  "SK Alam Prince George": [
+   {
+    "title": "2017 Arctic Cat M 8000 Mountain Cat (162)",
+    "stock": "NS269",
+    "id": "16267395",
+    "condition": "USED",
+    "odometer": "1419 mi",
+    "price_cad": 8900,
+    "biweekly": 117,
+    "type": "Snowmobile",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/6D/8E/6D8E9836-62B4-4737-8DC4-C592AC6A548E.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/03/2E/032E78C5-BEA3-40A4-AC17-B5F6A897E011.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/25/95/2595994F-AA91-40D3-8CFC-DD5622817612.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/EB/C8/EBC85C02-4C3D-40AF-8100-0DE26EA6BC07.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/4D/7A/4D7A1581-20F6-41CD-8674-E99C2F1F7D97.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/2D/D2/2DD2FCFD-157F-4810-BFD8-5FFA6803CA7C.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/USED-Inventory-2017-Arctic-Cat-Snowmobile-M-8000-Mountain-Cat-162-Northside-Motorsports-16267395?ref=list"
+   },
+   {
+    "title": "2026 Yamaha Viking EPS SE",
+    "stock": "YU26-014",
+    "id": "18326563",
+    "condition": "NEW",
+    "odometer": "0",
+    "price_cad": 23099,
+    "biweekly": 167,
+    "type": "Side-by-side",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/83/FC/83FC270B-D489-438B-B246-46FE37D35EA9.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/7B/A7/7BA7910C-28AF-4689-9B8A-8A12CA3DB3C3.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/47/BC/47BC90EA-7FC8-4E4E-A78C-1C1CE722544B.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/15/F6/15F659A2-4BE2-4B2F-B861-1F0A34632AE1.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/53/47/5347D7C4-74C8-4D59-AEA6-A4F860B71723.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/FC/A7/FCA7E418-0135-43CB-B632-56899DEDB533.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/NEW-Inventory-2026-Yamaha-Utility-Vehicle-Viking-EPS-SE-Northside-Motorsports-18326563?ref=list"
+   }
+  ],
+  "Sam S Alam Regina": [
+   {
+    "title": "2026 Suzuki KingQuad 750XPZ Cast Carbon",
+    "stock": "SQ26-001",
+    "id": "19342012",
+    "condition": "NEW",
+    "odometer": null,
+    "price_cad": 17999,
+    "biweekly": 127,
+    "type": "ATV",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/AA/83/AA83E03B-8016-433F-BD63-465E18B677DF.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/8E/95/8E956515-A5AC-4EC8-80AD-8496AE2DBD3D.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/38/A2/38A2BD5C-DFAF-4EF1-AF86-9A3F5C104ED0.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/7D/12/7D120419-48DB-4678-A845-CE6503F670A8.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/6C/73/6C73C2F7-9807-407E-AF15-0C69210AF9D9.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/85/A6/85A67242-D7CD-4BC1-BB1A-FED673EB9119.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/NEW-Inventory-2026-Suzuki-ATV-KingQuad-750XPZ-Cast-Carbon-Northside-Motorsports-19342012?ref=list"
+   },
+   {
+    "title": "2021 Yamaha Wolverine\u00ae RMAX\u21222 1000 EPS",
+    "stock": "YU24-067A",
+    "id": "19207969",
+    "condition": "USED",
+    "odometer": "1907 km",
+    "price_cad": 22977,
+    "biweekly": 167,
+    "type": "Side-by-side",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/B8/5E/B85E6ABB-1C9D-4BC1-AE1F-23F873A9B0A2.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/EE/94/EE942F51-AC31-4335-992A-EC928D6DDDBE.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/BC/30/BC3023CF-7F63-4ADF-96D7-F1911564DEEA.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/B9/F4/B9F48DE6-A11D-4E00-BDA9-E6DCD0A9CFF3.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/75/AA/75AA0AE7-6C56-46D8-A98D-468B40830D59.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/BA/FA/BAFAF081-BC88-40AE-BB9F-FCEFFFBD4389.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/USED-Inventory-2021-Yamaha-Utility-Vehicle-Wolverine-RMAX-2-1000-EPS-Northside-Motorsports-19207969?ref=list"
+   }
+  ],
+  "Samual Kollins Ottawa": [
+   {
+    "title": "2026 CFMOTO CFORCE 1000 Overland",
+    "stock": "CFQ26-012",
+    "id": "18758327",
+    "condition": "NEW",
+    "odometer": null,
+    "price_cad": 17949,
+    "biweekly": 127,
+    "type": "ATV",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/38/C9/38C977F7-14C4-4507-9022-6DA053459EA6.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/2A/43/2A436E89-C007-4ACA-8250-8C47520DB0B2.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/D3/AC/D3ACA101-B139-43CD-81E6-A21A5FC4DEE4.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/FB/98/FB987E9A-F5A8-4921-B3E4-A571510683C4.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/76/8C/768C3B2E-04F7-4CCA-B814-465F30A12BF6.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/AE/28/AE286C9B-A5FF-46FF-979A-1D6DBB02247C.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/NEW-Inventory-2026-CFMOTO-ATV-CFORCE-1000-Overland-Northside-Motorsports-18758327?ref=list"
+   },
+   {
+    "title": "2026 Honda Pioneer 1000-5P DLX",
+    "stock": "HU26-012",
+    "id": "19009725",
+    "condition": "NEW",
+    "odometer": null,
+    "price_cad": 30495,
+    "biweekly": 177,
+    "type": "Side-by-side",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/A5/E9/A5E9A94C-B33F-4657-80AA-F7794B92B5AE.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/2B/50/2B50A34F-4B66-4CF6-90ED-35D7E1DDE260.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/52/0E/520E2678-262E-4ADB-B326-D3A37B335958.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/67/6B/676BB21E-F9DD-42B6-BE55-8CC33324895D.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/55/FB/55FB2242-D1B0-458D-B8E5-BA4CAE556FA0.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/17/B2/17B2C83A-4112-4C0D-933E-3944B5879FB9.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/NEW-Inventory-2026-Honda-Utility-Vehicle-Pioneer-1000-5P-DLX-Northside-Motorsports-19009725?ref=list"
+   }
+  ],
+  "Sabas Powersports London": [
+   {
+    "title": "2027 CFMOTO CFORCE C4",
+    "stock": "CFQ27-001",
+    "id": "19190830",
+    "condition": "NEW",
+    "odometer": null,
+    "price_cad": 10349,
+    "biweekly": 117,
+    "type": "ATV",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/19/5C/195C5B07-D35A-4C89-BBB6-65B2016E6D54.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/2C/40/2C40E2A7-F0F6-4DE3-AB02-B342339EF8B4.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/9E/B5/9EB51228-30E3-4F1B-9E1C-D6AB5F14979B.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/80/1F/801F299B-4496-4E95-87C1-9FBC2FA74936.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/35/08/35081ED5-CB4F-429D-BBD1-9DB661BCA48E.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/FF/E3/FFE3DCB6-9B40-4D29-92D7-12908A0EEE6D.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/NEW-Inventory-2027-CFMOTO-ATV-CFORCE-C4-Northside-Motorsports-19190830?ref=list"
+   },
+   {
+    "title": "2026 Yamaha Wolverine Rmax2 1000 XT-R",
+    "stock": "YU26-016",
+    "id": "18424450",
+    "condition": "NEW",
+    "odometer": "0",
+    "price_cad": 41749,
+    "biweekly": 177,
+    "type": "Side-by-side",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/E3/6B/E36B71E6-ECDF-40A6-9937-F40F3B00F719.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/C2/6A/C26AA529-CEAD-4BF1-911C-AD4C8C4962EE.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/C4/61/C4615D78-FC76-40DC-8F7C-122B91D0BEC9.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/EA/83/EA83E718-6C31-438C-B717-78A50B393A4F.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/95/0B/950BCF1A-D746-49D7-B977-CDA49B4BB2D4.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/15/43/15430176-D8DB-45DA-9A9E-A829BBFD1FAD.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/NEW-Inventory-2026-Yamaha-Utility-Vehicle-Wolverine-Rmax2-1000-XT-R-Northside-Motorsports-18424450?ref=list"
+   }
+  ],
+  "Saba Kollins Thunder Bay": [
+   {
+    "title": "2026 Honda Rubicon 520 DCT Deluxe",
+    "stock": "HQ26-054",
+    "id": "18228236",
+    "condition": "NEW",
+    "odometer": "1 km",
+    "price_cad": 18864,
+    "biweekly": 127,
+    "type": "ATV",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/E4/BC/E4BC8594-3D9F-4DFC-A12E-0B37428AC6FB.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/87/D1/87D19686-7BD2-4017-966B-1F6C59DBCDF9.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/96/88/96885CDC-FE96-4F35-A3E6-C34D689B1E00.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/31/38/3138B2A7-275B-4559-BF5F-CBA3EDCBF2D9.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/74/CD/74CDF37D-A203-4E1F-95F7-2A257E63E982.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/68/1E/681E7D52-4E79-4BC7-A706-028A7EBBD77F.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/NEW-Inventory-2026-Honda-ATV-Rubicon-520-DCT-Deluxe-Northside-Motorsports-18228236?ref=list"
+   },
+   {
+    "title": "2026 Yamaha Wolverine X2 850 Utility",
+    "stock": "YU26-001",
+    "id": "17777209",
+    "condition": "NEW",
+    "odometer": "1 km",
+    "price_cad": 23149,
+    "biweekly": 167,
+    "type": "Side-by-side",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/AF/21/AF21A67E-A170-45CC-B9FD-B179E064A2D9.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/83/09/83091CDD-4301-4A3A-931C-508BDA239A97.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/9B/8B/9B8B640F-3136-4A98-B8B4-1D2078E1489B.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/E7/AC/E7AC5375-CD25-4D9E-BF20-AE8CF3622FD0.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/A1/B3/A1B35573-BD18-4A26-A264-13E93912AB89.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/6B/90/6B90F918-FE06-4338-8E1E-5013B887842C.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/NEW-Inventory-2026-Yamaha-UTV-Wolverine-X2-850-Utility-Northside-Motorsports-17777209?ref=list"
+   }
+  ],
+  "Alams Powersports Winnipeg": [
+   {
+    "title": "2026 CFMOTO CFORCE 400 Touring",
+    "stock": "CFQ26-017",
+    "id": "19101001",
+    "condition": "NEW",
+    "odometer": null,
+    "price_cad": 9149,
+    "biweekly": 117,
+    "type": "ATV",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/03/B5/03B5430F-4540-428E-982A-4F9A1893DA22.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/CE/F9/CEF9D394-4C62-442B-95F8-CFE1F7A5F4A6.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/E4/93/E49315CF-4A02-44FD-A04A-2041F22E28FD.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/51/11/5111AC42-3A18-49CF-86A5-E8D82F87022D.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/89/3F/893FF262-1397-4A98-ABC4-11120243F7F8.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/2E/A0/2EA0312A-85E4-477C-8859-C1FABFD27B97.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/NEW-Inventory-2026-CFMOTO-ATV-CFORCE-400-Touring-Northside-Motorsports-19101001?ref=list"
+   },
+   {
+    "title": "2024 Yamaha YZ85LW",
+    "stock": "CONSIGN",
+    "id": "18886818",
+    "condition": "USED",
+    "odometer": "10 mi",
+    "price_cad": 5600,
+    "biweekly": 117,
+    "type": "Motorcycle or dirt bike",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/87/F8/87F839C0-ABFB-43BD-BA80-7B482763F450.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/0B/AC/0BAC241A-2BD9-4236-9A35-4FF6E4AFACE8.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/04/77/04771A1A-4DE7-44B6-90D9-5FBFB8C52915.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/BC/AB/BCABC3B0-0611-4723-8B7C-A3CFBB85C83E.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/F3/67/F367A633-3E16-45E9-9471-1C7DB454E912.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/BB/57/BB57EA9F-3067-4F4A-9102-0D18D8A169BC.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/USED-Inventory-2024-Yamaha-Motorcycle-Scooter-YZ85LW-Northside-Motorsports-18886818?ref=list"
+   }
+  ],
+  "Saba Wagster Saskatoon": [
+   {
+    "title": "2026 Yamaha Grizzly EPS XT-R",
+    "stock": "YQ26-030",
+    "id": "18331764",
+    "condition": "NEW",
+    "odometer": null,
+    "price_cad": 15374,
+    "biweekly": 127,
+    "type": "ATV",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/14/71/1471D476-FBFF-489E-A9F7-B87DC39D7C7E.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/C7/F0/C7F07EEA-85B2-4615-A2E2-C411F7FF0B3E.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/00/D0/00D03337-D084-465F-9332-7F12A15C7999.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/7E/30/7E300927-106E-4D68-BA7B-6A42BA68244C.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/11/B6/11B6F0E1-CF50-4B36-9B61-6215417FE403.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/92/8C/928C7B37-5B1E-4403-804E-8F3E4ED69708.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/NEW-Inventory-2026-Yamaha-ATV-Grizzly-EPS-XT-R-Northside-Motorsports-18331764?ref=list"
+   },
+   {
+    "title": "2026 Honda CRF450RWE",
+    "stock": "HM26-028",
+    "id": "17781239",
+    "condition": "NEW",
+    "odometer": "1 km",
+    "price_cad": 19878,
+    "biweekly": 127,
+    "type": "Motorcycle or dirt bike",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/AC/28/AC287036-96D0-434C-B9AA-4AB2D53D68A4.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/4C/17/4C17C5E0-F7F5-4379-BF08-4202B07FA07E.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/9E/D0/9ED0D2E8-94B0-49DB-B485-F34F02DEFC80.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/D8/BF/D8BFD0AB-FCDD-4742-9AA6-D97C7A0B033B.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/F0/80/F080F3A2-216D-4583-9F9D-819DA0C97586.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/6D/7B/6D7BCE05-A7D7-4CFD-B764-D05A163E277F.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/NEW-Inventory-2026-Honda-Motorcycle-Scooter-CRF450RWE-Northside-Motorsports-17781239?ref=list"
+   }
+  ],
+  "Saba Riyahi Fort St John": [
+   {
+    "title": "2026 CFMOTO CFORCE 1000 Mv",
+    "stock": "CFQ26-002",
+    "id": "18444721",
+    "condition": "NEW",
+    "odometer": "0",
+    "price_cad": 18049,
+    "biweekly": 127,
+    "type": "ATV",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/98/E4/98E465AF-DB57-4707-AF30-0B9F396DEBF0.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/52/B1/52B16325-0AB8-4ABE-B8CF-85939FC07BF7.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/C9/CA/C9CAB236-CA54-494C-923B-4569CF4040DD.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/01/FB/01FB6727-AD52-48F4-8B0D-8A721B257344.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/44/3E/443E75CC-1110-4757-9583-F68F7180E1B4.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/B7/D5/B7D55A2D-D547-4EA2-9677-6FEDDD33E271.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/NEW-Inventory-2026-CFMOTO-ATV-CFORCE-1000-Mv-Northside-Motorsports-18444721?ref=list"
+   },
+   {
+    "title": "2026 Yamaha YZ250 70th Anniversary",
+    "stock": "YM26-021",
+    "id": "18222880",
+    "condition": "NEW",
+    "odometer": "0",
+    "price_cad": 18049,
+    "biweekly": 127,
+    "type": "Motorcycle or dirt bike",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/2B/D1/2BD112F7-1A44-4438-99DA-50F76CEB08B1.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/31/26/3126CD39-D72E-4E77-9ABD-0E735058398F.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/3F/A3/3FA3758C-662C-455B-98E6-99D4F851251D.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/83/36/83367BB7-7B8E-4EB0-92A4-AE8F72749171.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/31/73/317311C8-6472-4D47-901A-106F885D0356.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/4D/3D/4D3DE647-AAAE-42D6-8132-5D3F020CEC4A.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/NEW-Inventory-2026-Yamaha-Motorcycle-Scooter-YZ250-70th-Anniversary-Northside-Motorsports-18222880?ref=list"
+   }
+  ],
+  "Saba Styme Moncton": [
+   {
+    "title": "2026 CFMOTO CFORCE 400 Base",
+    "stock": "CFQ26-005",
+    "id": "18480244",
+    "condition": "NEW",
+    "odometer": "0",
+    "price_cad": 8099,
+    "biweekly": 117,
+    "type": "ATV",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/CA/34/CA34658A-05DA-4581-BF02-F5405C0D1220.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/00/1A/001A09B1-E23E-4939-8552-D50FB9E8A21A.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/3D/3B/3D3BE38A-0218-474D-BB4F-885FD422DA25.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/46/4E/464E5E4E-2B1F-492E-9C94-575D75B0378F.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/A7/53/A75353A4-AE56-4A01-B30F-CD2B66E110D3.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/D6/FA/D6FAA42D-7700-40B9-A268-D5A46E2AD9DE.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/NEW-Inventory-2026-CFMOTO-ATV-CFORCE-400-Base-Northside-Motorsports-18480244?ref=list"
+   },
+   {
+    "title": "2026 Yamaha Tenere 700",
+    "stock": "YM26-072",
+    "id": "18516148",
+    "condition": "NEW",
+    "odometer": "0",
+    "price_cad": 17699,
+    "biweekly": 127,
+    "type": "Motorcycle or dirt bike",
+    "photos": [
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/E4/F5/E4F539D1-A79E-40F3-ABC4-64B068AB8B97.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/C7/0E/C70E867C-CF36-482A-98AA-602BAD5AAC5C.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/38/F7/38F7DF78-74A3-43C4-AEB5-5BA33DECF8F8.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/18/9D/189DDAD5-79A8-4E74-AA04-8DB1460AB87B.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/FE/A4/FEA4738D-2A4A-47F2-A9D8-E7F73B3D8F9B.jpg",
+     "https://cdn.dealerspike.com/imglib/v1/800x600/imglib/Assets/Inventory/17/E9/17E98944-2B55-4ABB-BFB4-79E11D48A1A6.jpg"
+    ],
+    "source": "https://www.northsidemotorsports.ca/NEW-Inventory-2026-Yamaha-Motorcycle-Scooter-Tenere-700-Northside-Motorsports-18516148?ref=list"
+   }
+  ]
+ }
+}
